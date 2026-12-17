@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node and frontend build
+node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo
+
+# Test and E2E artifacts
+test-results/
+playwright-report/
+
+# Runtime data and secrets
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+data/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
